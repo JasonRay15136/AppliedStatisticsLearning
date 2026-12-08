@@ -1,0 +1,13 @@
+最佳参数： {'ridge__alpha': 10}
+最佳交叉验证R²： 0.18073317149994128
+最佳模型： Pipeline(steps=[('standardscaler', StandardScaler()),
+                ('ridge', Ridge(alpha=10))])
+final MAE:2.2026696900573737
+final R²:0.1503569749247453
+   param_ridge__alpha  mean_test_score  std_test_score  rank_test_score
+0                0.01         0.180399        0.043118                4
+1                0.10         0.180403        0.043105                3
+2                1.00         0.180441        0.042984                2
+3               10.00         0.180733        0.041817                1
+4              100.00         0.177751        0.033686                5
+5             1000.00         0.101260        0.017065                6
