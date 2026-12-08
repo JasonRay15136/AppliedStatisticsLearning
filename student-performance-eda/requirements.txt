@@ -3,3 +3,4 @@ matplotlib
 seaborn
 scipy
 statsmodels
+scikit-learn>=1.4
